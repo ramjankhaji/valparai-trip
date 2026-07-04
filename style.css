@@ -1,0 +1,1076 @@
+/* =====================================================
+   Valparai Adventure 2026
+   Premium Travel Website
+   Part 1
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+--primary:#2E8B57;
+--secondary:#0F172A;
+--accent:#FFD54F;
+--white:#ffffff;
+--text:#333;
+--light:#f5f7fa;
+--glass:rgba(255,255,255,.15);
+--shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#f5f7fa;
+color:#333;
+overflow-x:hidden;
+line-height:1.6;
+
+}
+
+/* ===============================
+Navigation
+================================ */
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:999;
+
+backdrop-filter:blur(15px);
+background:rgba(15,23,42,.85);
+
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+.navbar{
+
+max-width:1300px;
+margin:auto;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 40px;
+
+}
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:12px;
+
+color:white;
+font-size:24px;
+font-weight:700;
+
+}
+
+.logo i{
+
+color:#FFD54F;
+
+font-size:28px;
+
+}
+
+.navbar ul{
+
+display:flex;
+list-style:none;
+gap:28px;
+
+}
+
+.navbar a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+.navbar a:hover{
+
+color:#FFD54F;
+
+}
+
+/* ===============================
+Hero Section
+================================ */
+
+.hero{
+
+height:100vh;
+
+background:url("images/hero.jpg") center center/cover no-repeat;
+
+position:relative;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.overlay{
+
+width:100%;
+height:100%;
+
+background:linear-gradient(
+rgba(0,0,0,.55),
+rgba(0,0,0,.45)
+);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.hero-content{
+
+text-align:center;
+color:white;
+
+max-width:1100px;
+
+padding:20px;
+
+}
+
+.hero-content h1{
+
+font-size:72px;
+
+font-weight:800;
+
+margin-bottom:15px;
+
+}
+
+.hero-content h2{
+
+font-size:34px;
+
+margin-bottom:20px;
+
+color:#FFD54F;
+
+}
+
+.hero-content p{
+
+font-size:22px;
+
+margin-bottom:50px;
+
+}
+
+/* ===============================
+Trip Cards
+================================ */
+
+.trip-info{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-bottom:40px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(12px);
+
+padding:25px;
+
+border-radius:18px;
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+background:rgba(255,255,255,.22);
+
+}
+
+.card h3{
+
+font-size:22px;
+
+margin-bottom:10px;
+
+}
+
+.card p{
+
+font-size:18px;
+
+}
+
+/* ===============================
+Buttons
+================================ */
+
+.btn{
+
+display:inline-block;
+
+padding:16px 38px;
+
+background:#FFD54F;
+
+color:#222;
+
+font-weight:700;
+
+text-decoration:none;
+
+border-radius:50px;
+
+transition:.35s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.btn:hover{
+
+transform:translateY(-4px);
+
+background:white;
+
+}
+
+.btn-small{
+
+display:inline-block;
+
+padding:10px 20px;
+
+background:#2E8B57;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:30px;
+
+margin-top:15px;
+
+transition:.3s;
+
+}
+
+.btn-small:hover{
+
+background:#1d6b43;
+
+}
+
+/* ===============================
+Container
+================================ */
+
+.container{
+
+max-width:1200px;
+
+margin:auto;
+
+padding:100px 30px;
+
+}
+
+.container h2{
+
+font-size:42px;
+
+margin-bottom:25px;
+
+color:#0F172A;
+
+text-align:center;
+
+}
+
+/* ===============================
+About Section
+================================ */
+
+#trip{
+
+background:white;
+
+}
+
+#trip p{
+
+max-width:950px;
+
+margin:auto;
+
+font-size:18px;
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+/* ===============================
+Highlights
+================================ */
+
+.highlights{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:30px;
+
+}
+
+.highlight{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:var(--shadow);
+
+transition:.35s;
+
+}
+
+.highlight:hover{
+
+transform:translateY(-12px);
+
+}
+
+.highlight i{
+
+font-size:45px;
+
+color:#2E8B57;
+
+margin-bottom:20px;
+
+}
+
+.highlight h3{
+
+font-size:24px;
+
+margin-bottom:10px;
+
+color:#0F172A;
+
+}
+
+.highlight p{
+
+font-size:16px;
+
+margin:0;
+
+}
+
+/* =======================================
+Continue in Part 2
+Timeline
+Places
+Food
+Budget
+Packing
+Footer
+Responsive Design
+Animations
+Dark Mode
+======================================= */
+
+/* =====================================================
+   Part 2
+   Timeline • Places • Food • Budget • Packing
+   Footer • Responsive • Animations
+=====================================================*/
+
+/* Timeline */
+
+.timeline{
+    position:relative;
+    margin-top:60px;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    width:4px;
+    height:100%;
+    background:var(--primary);
+    transform:translateX(-50%);
+}
+
+.timeline-item{
+
+    width:45%;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:50px;
+    box-shadow:var(--shadow);
+    position:relative;
+    transition:.3s;
+
+}
+
+.timeline-item:hover{
+
+transform:translateY(-8px);
+
+}
+
+.timeline-item:nth-child(odd){
+
+margin-right:auto;
+
+}
+
+.timeline-item:nth-child(even){
+
+margin-left:auto;
+
+}
+
+.timeline-item h3{
+
+margin-bottom:20px;
+color:var(--primary);
+
+}
+
+.timeline-item ul{
+
+padding-left:20px;
+
+}
+
+.timeline-item li{
+
+margin-bottom:12px;
+
+}
+
+
+/* Places */
+
+#places{
+
+background:#f7f9fb;
+
+}
+
+.places-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+}
+
+.place-card{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:var(--shadow);
+
+transition:.35s;
+
+}
+
+.place-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.place-card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.place-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+.place-card h3{
+
+padding:20px 20px 10px;
+
+color:var(--primary);
+
+}
+
+.place-card p{
+
+padding:0 20px 20px;
+
+}
+
+.place-card .btn-small{
+
+margin:0 20px 25px;
+
+}
+
+
+/* Food */
+
+.food-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+}
+
+.food-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:18px;
+
+box-shadow:var(--shadow);
+
+}
+
+.food-card h3{
+
+margin-bottom:20px;
+
+color:var(--primary);
+
+}
+
+.food-card ul{
+
+padding-left:20px;
+
+}
+
+.food-card li{
+
+margin-bottom:10px;
+
+}
+
+
+/* Budget */
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:30px;
+
+background:white;
+
+box-shadow:var(--shadow);
+
+overflow:hidden;
+
+border-radius:15px;
+
+}
+
+th{
+
+background:var(--primary);
+
+color:white;
+
+padding:18px;
+
+}
+
+td{
+
+padding:16px;
+
+border-bottom:1px solid #eee;
+
+text-align:center;
+
+}
+
+tr:hover{
+
+background:#f4f4f4;
+
+}
+
+
+/* Packing */
+
+.checklist{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:18px;
+
+margin-top:40px;
+
+}
+
+.checklist label{
+
+background:white;
+
+padding:18px;
+
+border-radius:15px;
+
+box-shadow:var(--shadow);
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.checklist label:hover{
+
+background:#ecfff2;
+
+transform:translateY(-4px);
+
+}
+
+
+/* Emergency */
+
+.emergency-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.emergency-grid div{
+
+background:white;
+
+padding:30px;
+
+text-align:center;
+
+border-radius:18px;
+
+box-shadow:var(--shadow);
+
+}
+
+.emergency-grid h3{
+
+margin-bottom:15px;
+
+color:var(--primary);
+
+}
+
+
+/* Footer */
+
+footer{
+
+background:var(--secondary);
+
+color:white;
+
+padding:60px 20px;
+
+text-align:center;
+
+}
+
+footer h2{
+
+margin-bottom:15px;
+
+color:white;
+
+}
+
+footer p{
+
+opacity:.85;
+
+margin-bottom:10px;
+
+}
+
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:var(--primary);
+
+border-radius:20px;
+
+}
+
+
+/* Fade Animation */
+
+.timeline-item,
+.place-card,
+.food-card,
+.highlight{
+
+animation:fadeUp .8s ease both;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+padding:20px;
+
+}
+
+.navbar ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.hero-content h1{
+
+font-size:52px;
+
+}
+
+.hero-content h2{
+
+font-size:28px;
+
+}
+
+.trip-info{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.highlights{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.timeline::before{
+
+left:20px;
+
+}
+
+.timeline-item{
+
+width:100%;
+
+margin-left:40px !important;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.hero-content h1{
+
+font-size:40px;
+
+}
+
+.hero-content h2{
+
+font-size:22px;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+}
+
+.trip-info{
+
+grid-template-columns:1fr;
+
+}
+
+.highlights{
+
+grid-template-columns:1fr;
+
+}
+
+.container{
+
+padding:70px 20px;
+
+}
+
+.container h2{
+
+font-size:32px;
+
+}
+
+.places-grid,
+.food-grid,
+.emergency-grid{
+
+grid-template-columns:1fr;
+
+}
+
+table{
+
+font-size:14px;
+
+}
+
+}
+
+
+/* Floating Button */
+
+.floating-btn{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+background:var(--primary);
+
+color:white;
+
+width:60px;
+
+height:60px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+text-decoration:none;
+
+font-size:24px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+.floating-btn:hover{
+
+transform:scale(1.1);
+
+}
+
+
+/* Hero Text Animation */
+
+.hero-content h1{
+
+animation:slideDown 1s ease;
+
+}
+
+.hero-content p{
+
+animation:fadeUp 1.2s ease;
+
+}
+
+@keyframes slideDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* Optional Dark Theme */
+
+body.dark{
+
+background:#0b1120;
+
+color:#f2f2f2;
+
+}
+
+body.dark section{
+
+background:#111827;
+
+}
+
+body.dark .card,
+body.dark .highlight,
+body.dark .place-card,
+body.dark .food-card,
+body.dark .timeline-item,
+body.dark table,
+body.dark .emergency-grid div,
+body.dark .checklist label{
+
+background:#1f2937;
+
+color:white;
+
+}
+
+body.dark h2,
+body.dark h3{
+
+color:#FFD54F;
+
+}
